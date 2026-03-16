@@ -1,0 +1,5 @@
+*.elc
+*~
+/.cask
+/.dir-locals.el
+/.projectile
